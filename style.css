@@ -1,0 +1,134 @@
+/* 1. إعدادات عامة - Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* لضمان حساب الأحجام بشكل صحيح */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #fcfcfc;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* 2. تنسيق الهيدر باستخدام Flexbox */
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.logo span {
+    color: #007bff;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #444;
+    font-weight: 600;
+}
+
+/* 3. تنسيق قسم الهيرو */
+.hero-section {
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    padding: 0 10%;
+}
+
+.hero-title {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.cta-button {
+    display: inline-block;
+    padding: 12px 30px;
+    background-color: #007bff;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 25px;
+}
+
+/* 4. تنسيق قسم الخدمات باستخدام Flexbox */
+.services-section {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.services-grid {
+    display: flex;
+    gap: 25px;
+    margin-top: 40px;
+    justify-content: center;
+}
+
+.service-card {
+    flex: 1; /* توزيع الكروت بالتساوي */
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.service-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+/* 5. تنسيق قسم من نحن */
+.about-section {
+    display: flex;
+    align-items: center;
+    padding: 80px 8%;
+    gap: 50px;
+    background-color: #fff;
+}
+
+.about-text-container, .about-image-container {
+    flex: 1;
+}
+
+.about-img {
+    max-width: 100%;
+    border-radius: 15px;
+}
+
+/* 6. تنسيق الفوتر */
+.main-footer {
+    background-color: #222;
+    color: #fff;
+    padding: 40px 8%;
+    text-align: center;
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.social-media {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.social-link {
+    color: #aaa;
+    text-decoration: none;
+}
